@@ -1,0 +1,38 @@
+command: python run_experiment.py
+cwd: equal3_run (extracted experiment, tests/ai_tests.py replaced by the first-three cut)
+exit_code: 0
+
+--- stdout ---
+{
+  "table": [
+    {
+      "arm": "manual",
+      "tests": 30,
+      "faults": 20,
+      "faults_detected": 11,
+      "fault_detection_rate_pct": 55.0,
+      "line_coverage_pct": 86.5,
+      "redundant_tests": 23,
+      "median_suite_ms": 0.0023
+    },
+    {
+      "arm": "ai",
+      "tests": 30,
+      "faults": 20,
+      "faults_detected": 18,
+      "fault_detection_rate_pct": 90.0,
+      "line_coverage_pct": 94.6,
+      "redundant_tests": 19,
+      "median_suite_ms": 0.0024
+    }
+  ],
+  "overlap": {
+    "both": 10,
+    "manual_only": 1,
+    "ai_only": 8,
+    "neither": 1,
+    "excluded_equivalent": []
+  }
+}
+
+--- stderr ---

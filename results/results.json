@@ -1,0 +1,214 @@
+{
+  "table": [
+    {
+      "arm": "manual",
+      "tests": 30,
+      "faults": 20,
+      "faults_detected": 11,
+      "fault_detection_rate_pct": 55.0,
+      "line_coverage_pct": 86.5,
+      "redundant_tests": 23,
+      "median_suite_ms": 0.0024
+    },
+    {
+      "arm": "ai",
+      "tests": 45,
+      "faults": 20,
+      "faults_detected": 19,
+      "fault_detection_rate_pct": 95.0,
+      "line_coverage_pct": 100.0,
+      "redundant_tests": 34,
+      "median_suite_ms": 0.0031
+    }
+  ],
+  "overlap": {
+    "both": 10,
+    "manual_only": 1,
+    "ai_only": 9,
+    "neither": 0,
+    "excluded_equivalent": []
+  },
+  "rows": [
+    {
+      "function": "clamp",
+      "mutant": "m1_no_bound_swap",
+      "manual_killed": false,
+      "ai_killed": true
+    },
+    {
+      "function": "clamp",
+      "mutant": "m2_no_upper_clamp",
+      "manual_killed": false,
+      "ai_killed": true
+    },
+    {
+      "function": "clamp",
+      "mutant": "_coverage",
+      "manual_killed": 71.4,
+      "ai_killed": 100.0
+    },
+    {
+      "function": "safe_div",
+      "mutant": "m1_zero_check_is_one",
+      "manual_killed": true,
+      "ai_killed": false
+    },
+    {
+      "function": "safe_div",
+      "mutant": "m2_floor_div",
+      "manual_killed": false,
+      "ai_killed": true
+    },
+    {
+      "function": "safe_div",
+      "mutant": "_coverage",
+      "manual_killed": 100.0,
+      "ai_killed": 100.0
+    },
+    {
+      "function": "grade",
+      "mutant": "m1_zero_invalid",
+      "manual_killed": true,
+      "ai_killed": true
+    },
+    {
+      "function": "grade",
+      "mutant": "m2_ninety_not_a",
+      "manual_killed": false,
+      "ai_killed": true
+    },
+    {
+      "function": "grade",
+      "mutant": "_coverage",
+      "manual_killed": 72.7,
+      "ai_killed": 100.0
+    },
+    {
+      "function": "is_palindrome",
+      "mutant": "m1_case_sensitive",
+      "manual_killed": true,
+      "ai_killed": true
+    },
+    {
+      "function": "is_palindrome",
+      "mutant": "m2_keep_punctuation",
+      "manual_killed": false,
+      "ai_killed": true
+    },
+    {
+      "function": "is_palindrome",
+      "mutant": "_coverage",
+      "manual_killed": 100.0,
+      "ai_killed": 100.0
+    },
+    {
+      "function": "normalize_ws",
+      "mutant": "m1_split_space_only",
+      "manual_killed": true,
+      "ai_killed": true
+    },
+    {
+      "function": "normalize_ws",
+      "mutant": "m2_strip_only",
+      "manual_killed": true,
+      "ai_killed": true
+    },
+    {
+      "function": "normalize_ws",
+      "mutant": "_coverage",
+      "manual_killed": 100.0,
+      "ai_killed": 100.0
+    },
+    {
+      "function": "unique_sorted",
+      "mutant": "m1_keep_duplicates",
+      "manual_killed": true,
+      "ai_killed": true
+    },
+    {
+      "function": "unique_sorted",
+      "mutant": "m2_descending",
+      "manual_killed": true,
+      "ai_killed": true
+    },
+    {
+      "function": "unique_sorted",
+      "mutant": "_coverage",
+      "manual_killed": 100.0,
+      "ai_killed": 100.0
+    },
+    {
+      "function": "second_largest",
+      "mutant": "m1_no_unique",
+      "manual_killed": false,
+      "ai_killed": true
+    },
+    {
+      "function": "second_largest",
+      "mutant": "m2_returns_largest",
+      "manual_killed": true,
+      "ai_killed": true
+    },
+    {
+      "function": "second_largest",
+      "mutant": "_coverage",
+      "manual_killed": 100.0,
+      "ai_killed": 100.0
+    },
+    {
+      "function": "discount_price",
+      "mutant": "m1_pct_not_clamped",
+      "manual_killed": false,
+      "ai_killed": true
+    },
+    {
+      "function": "discount_price",
+      "mutant": "m2_no_vip",
+      "manual_killed": false,
+      "ai_killed": true
+    },
+    {
+      "function": "discount_price",
+      "mutant": "_coverage",
+      "manual_killed": 100.0,
+      "ai_killed": 100.0
+    },
+    {
+      "function": "count_vowels",
+      "mutant": "m1_case_sensitive",
+      "manual_killed": true,
+      "ai_killed": true
+    },
+    {
+      "function": "count_vowels",
+      "mutant": "m2_y_is_vowel",
+      "manual_killed": false,
+      "ai_killed": true
+    },
+    {
+      "function": "count_vowels",
+      "mutant": "_coverage",
+      "manual_killed": 100.0,
+      "ai_killed": 100.0
+    },
+    {
+      "function": "in_range_count",
+      "mutant": "m1_exclude_ends",
+      "manual_killed": true,
+      "ai_killed": true
+    },
+    {
+      "function": "in_range_count",
+      "mutant": "m2_exclude_hi",
+      "manual_killed": true,
+      "ai_killed": true
+    },
+    {
+      "function": "in_range_count",
+      "mutant": "_coverage",
+      "manual_killed": 100.0,
+      "ai_killed": 100.0
+    }
+  ],
+  "note": "Pilot. AI arm is this session's LLM, not ChatGPT/Gemini."
+}

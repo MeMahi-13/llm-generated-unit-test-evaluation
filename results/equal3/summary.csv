@@ -1,0 +1,3 @@
+arm,tests,faults,faults_detected,fault_detection_rate_pct,line_coverage_pct,redundant_tests,median_suite_ms
+manual,30,20,11,55.0,86.5,23,0.0023
+ai,30,20,18,90.0,94.6,19,0.0024

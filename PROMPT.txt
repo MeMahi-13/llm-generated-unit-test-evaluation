@@ -1,0 +1,12 @@
+You are writing pytest-style unit tests for the function below.
+Rules:
+- Import the function as: from src import subjects as S
+- Call it as S.<name>(...), never a local alias.
+- Cover a typical case, every boundary named in the docstring, and one empty or invalid case.
+- Add one extra smoke check.
+- Every test function name starts with test_ai_.
+- Output only Python test functions. Do not modify the function under test.
+- Do not look at any faulty versions.
+
+Function source:
+<paste one function from src/subjects.py>
